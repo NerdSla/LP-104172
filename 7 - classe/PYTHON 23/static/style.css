@@ -14,3 +14,22 @@ p {
     font-size: 15px;
     color: rgb(252, 1, 1);
 }
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url(img/bg-index.avif);
+}
+
+.body-servico {
+    background-image: url(img/bg-servico.jpg);
+}
+
+.body-sobre {
+    background-image: url(img/bg-sobre.jpg);
+}

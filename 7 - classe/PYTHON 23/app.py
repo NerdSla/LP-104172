@@ -11,9 +11,15 @@ app = Flask(__name__)
 def home():
     return render_template('index.html')
 
+# O ENDEREÇO DO SITE MUDOU PARA 127.0.0.1:5000/sobre
 @app.route('/sobre')
-def home():
+def sobre():
     return render_template('sobre.html')
+
+# O ENDEREÇO DO SITE MUDOU PARA 127.0.0.1:5000/servico
+@app.route('/servico')
+def servico():
+    return render_template('servico.html')
 
 # FUNÇÃO PARA EXECUTAR O ARQUIVO PYTHON (app.py).
 if __name__ == '__main__':
